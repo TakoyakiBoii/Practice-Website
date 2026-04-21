@@ -1,0 +1,60 @@
+/* Top 10 most messy css stylesheet thingy */
+
+html {
+	cursor: url("https://file.garden/Z_3yi196v1JJTjAw/Frutiger%20Aero%20Assets/SmallerGoldfish.png"), default;
+}
+
+body {
+	background-image: url('https://file.garden/Z_3yi196v1JJTjAw/Frutiger%20Aero%20Assets/Background.png');
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+	font-family: "Sawarabi Gothic", sans-serif;
+}
+
+.content {
+	background-color: #fefefe;
+	text-align: center;
+	margin: auto;
+	width: 1000px;
+	height: 80px;
+	color: #0032db;
+	z-index: 1;
+	
+	/* Border */
+	border-style: solid;
+	border-width: 8px;
+	border-color: #71ab23;
+	border-radius: 15px;
+}
+
+.popup {
+	z-index: 3;
+	position: absolute;
+}
+
+.popupButtons {
+	z-index: 4;
+	position: absolute;
+}
+
+.element {
+	z-index: 5;
+	position: absolute;
+}
+
+img {
+	height: 150px;
+}
+
+button {
+	padding: 4px 14px;
+	background-color: transparent;
+    background-repeat: no-repeat;
+	color: transparent;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    outline: none;
+	cursor: url("https://file.garden/Z_3yi196v1JJTjAw/Frutiger%20Aero%20Assets/SmallerGoldfishButSideways.png"), pointer;
+}
